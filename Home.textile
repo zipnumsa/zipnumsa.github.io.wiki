@@ -34,6 +34,7 @@
 <li><a href="" target="_blank">전국모</li>
 <li><a href="" target="_blank">참사랑</li>
 <li><a href="" target="_blank">개인</li>
+        <ul>
 </ul>
 <p>자료 가공을 위하여</p>
 <ul>
