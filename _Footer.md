@@ -1,1 +1,1 @@
-&copy; [jangi.net](jangi.net)
+&copy; [http://jangi.net](jangi.net)
