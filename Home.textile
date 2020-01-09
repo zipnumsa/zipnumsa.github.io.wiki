@@ -10,7 +10,7 @@
             <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewanalytics?embedded=true" target="_blank">잘 된 수업 사례 결과 보기</a> : [[수업사례임시답변]]</li>
 </ul>
 
-<p>[준비중] 망한 수업 사례 공유 <img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/gear.png?raw=true" height="15px"></p>
+<p>[<img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/gear.png?raw=true" height="25px">준비중] 망한 수업 사례 공유 </p>
 <ul>
             <li>[[망한 수업]] 보러 가기</li>
 </ul>
