@@ -4,9 +4,9 @@
                     <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfQCp_JmaVPmAVOKPSJ0mR5Q71sVuRn_YmC7CVBESxAYT86Tw/viewanalytics" target="_blank">다른 사람의 연수 목표 보기</a></li>
 </ul>
        
-<p>[참여형] 수업 사례 공유 <img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/icon_new.gif?raw=true" height="15px"></p>
+<p>[참여형] 수업 사례 공유 </p>
 <ul>
-            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewform?embedded=true" target="_blank">잘 된 수업 사례 나눠 주기</a></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewform?embedded=true" target="_blank">잘 된 수업 사례 나눠 주기</a> : <a href="https://zipnumsa.github.io/disqus.html"><b><i>다른 방식으로 나눠 주기</i></b></a><img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/icon_new.gif?raw=true" height="15px"></li>
             <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewanalytics?embedded=true" target="_blank">잘 된 수업 사례 결과 보기</a> : [[수업사례임시답변]]</li>
 </ul>
 
