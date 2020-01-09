@@ -24,10 +24,10 @@
 <p>형성적 평가를 위하여</p>
 <ul>
             <li>진단평가에 적합한 [[멘티미터]]</li>
-            <li><a href="" target="_blank">형성평가에 적합한 플리커스</a></li>
-            <li><a href="" target="_blank">총괄평가에 적합한 구글설문</a></li>
-            <li><a href="" target="_blank">암기숙달에 적합한 클래스카드</a></li>
-            <li><a href="" target="_blank">수행평가에 적합한 플립그리드</a></li>
+            <li>형성평가에 적합한 [[플리커스]]</li>
+            <li>총괄평가에 적합한 [[구글설문]]</li>
+            <li>암기숙달에 적합한 [[클래스카드]]</li>
+            <li>수행평가에 적합한 [[플립그리드]]</li>
 </ul>
 <p>자료 수집을 위하여</p>
 <ul>
@@ -41,9 +41,12 @@
             </ul>
 <li>수업 자료</li>
         <ul>
-<li><a href="" target="_blank">전국모</li>
-<li><a href="" target="_blank">참사랑</li>
-<li><a href="" target="_blank">개인</li>
+<li><a href="http://naramal.or.kr" target="_blank">전국모</li>
+<li><a href="http://cafe.daum.net/truedu" target="_blank">참사랑</li>
+<li><a href="http://blog.daum.net/ddic91" target="_blank">이상덕 샘</li>
+<li><a href="http://scammar.com" target="_blank">나찬연 샘</li>
+<li><a href="http://blog.daum.net/nojeong" target="_blank">노정 샘</li>
+<li><a href="https://cafe.naver.com/pensudabang" target="_blank">부산 중등 수다방</li>
         </ul>
 </ul>
 <p>자료 가공을 위하여</p>
