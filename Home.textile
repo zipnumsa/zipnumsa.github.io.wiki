@@ -1,10 +1,10 @@
-<p>[참여형] 연수 참가 관련 <img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/icon_new.gif?raw=true" height="14px"></p>
+<p>[참여형] 연수 참가 관련 </p>
 <ul>
                     <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfQCp_JmaVPmAVOKPSJ0mR5Q71sVuRn_YmC7CVBESxAYT86Tw/viewform?embedded=true" target="_blank">연수에서 얻어가고 싶은 것 쓰기</a></li>
                     <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSfQCp_JmaVPmAVOKPSJ0mR5Q71sVuRn_YmC7CVBESxAYT86Tw/viewanalytics" target="_blank">다른 사람의 연수 목표 보기</a></li>
 </ul>
        
-<p>[참여형] 수업 사례 공유(기본 방식: <b>추천</b>)<img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/icon_new.gif?raw=true" height="15px"> </p>
+<p>[참여형] 수업 사례 공유(기본 방식: <b>추천</b>) </p>
 <ul>
             <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewform?embedded=true" target="_blank">잘 된 수업 사례 나눠 주기(기본)</a></li>
             <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewanalytics?embedded=true" target="_blank">잘 된 수업 사례 결과 보기(기본)</a> : [[수업사례임시답변]]</li>
@@ -16,7 +16,7 @@
             <li><a href="https://zipnumsa.github.io/disqus.html">파일 첨부 포함된 페이지 가서 보기</a></li>
 </ul>
 
-<p><img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/gear.png?raw=true" height="25px">[준비중] 망한 수업 사례 공유 </p>
+<p>[참여중] 망한 수업 사례 공유 <img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/icon_new.gif?raw=true" height="15px"></p>
 <ul>
             <li>[[망한 수업]] 보러 가기</li>
 </ul>
@@ -59,11 +59,11 @@
 </ul>
 <p>자료 가공을 위하여</p>
 <ul>
-            <li><a href="" target="_blank">유튜브 영상 다운로드</a></li>
-            <li><a href="" target="_blank">네이버TV등 영상 녹화</a></li>
-            <li><a href="" target="_blank">영상 자르기</a></li>
-            <li><a href="" target="_blank">영상 편집하기</a></li>
-            <li><a href="" target="_blank">음성 자르고 편집하기</a></li>
-            <li><a href="" target="_blank">그림 자르고 편집하기</a></li>
+            <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=789" target="_blank">유튜브 영상 다운로드</a></li>
+            <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=790" target="_blank">네이버TV등 영상 녹화</a></li>
+            <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=791" target="_blank">영상 자르기</a></li>
+            <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=723" target="_blank">영상 편집하기</a></li>
+            <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=792" target="_blank">음성 자르고 편집하기</a></li>
+            <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=793" target="_blank">그림 자르고 편집하기</a></li>
 </ul>
   <div><a href="https://zipnumsa.github.io">참고</a></div>
