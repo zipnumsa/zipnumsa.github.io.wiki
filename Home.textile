@@ -41,13 +41,21 @@
             </ul>
 <li>수업 자료</li>
         <ul>
-<li><a href="http://naramal.or.kr" target="_blank">전국모</li>
-<li><a href="http://cafe.daum.net/truedu" target="_blank">참사랑</li>
-<li><a href="http://blog.daum.net/ddic91" target="_blank">이상덕 샘</li>
-<li><a href="http://scammar.com" target="_blank">나찬연 샘</li>
-<li><a href="http://blog.daum.net/nojeong" target="_blank">노정 샘</li>
-<li><a href="https://cafe.naver.com/pensudabang" target="_blank">부산 중등 수다방</li>
-        </ul>
+<li><a href="http://cafe.daum.net/truedu" target="_blank">국어 임용 준비방:  (합격후기, 문제복기 등)+합격한 현직교사 자료 공유</li>
+<li><a href="http://blog.daum.net/ddic91" target="_blank">문법문학독서작문가리지 않는 자료 공유 이상덕 선생님</li>
+<li><a href="http://scammar.com" target="_blank">문법 특히 국어사 질답 끝판왕 나찬연 교수님</li>
+<li><a href="http://blog.naver.com/miffysuran" target="_blank">독서토론 자료 많음 김수란 샘</li>
+<li><a href="http://blog.daum.net/nojeong" target="_blank">다른 자료도 많지만 주로 교육연극 기법 노정샘블로그</li>
+<li><a href="http://cafe.naver.com/pensudabang" target="_blank">부산 교육청에서 만든 자료 공유방 수다방</li>
+<li><a href="http://cafe.naver.com/ket21" target="_blank">행정적인 문제, 학생지도 문제는 여기서 검색하세요. 돌봄치유카페</li>
+<li><a href="https://dasidasi.tistory.com" target="_blank">(고등)모든 수업을 세 가지 키워드로 해결하는 김병섭 쌤</li> 
+<li><a href="http://blog.naver.com/wintertree91" target="_blank">대한민국 독서교육을 지배하는 송승훈쌤 블로그</li>
+<li><a href="http://webzine-serii.re.kr/category/2019/2019spring" target="_blank">교육트렌드를 한눈에 보는 서울교육 웹진</li>
+<li><a href="https://korean.go.kr/front/bookLink/bookLinkList.do?part=1&mn_id=209" target="_blank">학술논문을 읽기는 부담스럽다면 "새국어생활'로 최신문법 동향보기</li>
+<li><a href="http://munsu.kr" target="_blank">회원가입해야되지만 방대한 자료가</li>
+<li><a href="http://good.edunet4u.net" target="_blank">우수수업동영상을 보고 싶으면 교육부 우수수업</li>
+<li><a href="http://koredu.new21.net" target="_blank">국어교사단톡방에 올라온 질문답변을 모아 둔 곳</li>
+<li><a href="http://jangi.net" target="_blank">중학교 수업 자료 공유 김중수 개인 홈페이지</li>
 </ul>
 <p>자료 가공을 위하여</p>
 <ul>
