@@ -4,3 +4,4 @@
 * [스노우캣](http://snowcat.co.kr)
 * [장이넷](http://jangi.net)
 * [국어교육위키](http://koredu.new21.net)
+* [펜탁스클럽](http://pentaxclub.com)
