@@ -7,7 +7,7 @@
 <p>[참여형] 수업 사례 공유(기본 방식: <b>추천</b>) </p>
 <ul>
             <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewform?embedded=true" target="_blank">잘 된 수업 사례 나눠 주기(기본)</a></li>
-            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewanalytics?embedded=true" target="_blank">잘 된 수업 사례 결과 보기(기본)</a> : [[수업사례임시답변]]</li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeLX9-Pxc_qyK7b7-nJUODbq3_lJ7PWiHMtuBOYOAdICyvCBA/viewanalytics?embedded=true" target="_blank">잘 된 수업 사례 결과 보기(기본)</a> : [[수업사례임시답변]], [[수업사례정리]]</li>
 </ul>
 
 <p>[참여형] 수업 사례 공유(다른 방식: <i>보기 복잡함</i>) </p>
