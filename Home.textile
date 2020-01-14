@@ -23,7 +23,7 @@
 </ul>
 
 <h1> 연수 전 정보 제공 </h1>
-<p>형성적 평가를 위하여</p>
+<h2>형성적 평가를 위하여</h2>
 <ul>
             <li>진단평가에 적합한 [[멘티미터]]</li>
             <li>형성평가에 적합한 [[플리커스]]</li>
@@ -31,7 +31,7 @@
             <li>암기숙달에 적합한 [[클래스카드]]</li>
             <li>수행평가에 적합한 [[플립그리드]]</li>
 </ul>
-<p>자료 수집을 위하여</p>
+<h2>자료 수집을 위하여</h2>
 <ul>
     <li>현실 자료</li>
         <ul>
@@ -60,7 +60,7 @@
 <li><a href="http://jangi.net" target="_blank">중학교 수업 자료 공유 김중수 개인 홈페이지</li>
 </ul>
 </ul>
-<p>자료 가공을 위하여</p>
+<h2>자료 가공을 위하여</h2>
 <ul>
             <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=789" target="_blank">유튜브 영상 다운로드</a></li>
             <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=790" target="_blank">네이버TV등 영상 녹화</a></li>
