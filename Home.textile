@@ -57,6 +57,7 @@
 <li><a href="http://koredu.new21.net" target="_blank">국어교사단톡방에 올라온 질문답변을 모아 둔 곳</li>
 <li><a href="http://jangi.net" target="_blank">중학교 수업 자료 공유 김중수 개인 홈페이지</li>
 </ul>
+</ul>
 <p>자료 가공을 위하여</p>
 <ul>
             <li><a href="http://jangi.net/RG/rg4_board/view.php?&bbs_code=qou&page=1&bd_num=789" target="_blank">유튜브 영상 다운로드</a></li>
