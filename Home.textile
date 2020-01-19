@@ -1,3 +1,6 @@
+<h1> 0. 연수 중 질의응답 <img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/icon_new.gif?raw=true" height="15px"></h1>
+[[연수중질의응답]]
+
 <h1> 1. 연수 전 의견 수렴 </h1>
 <p>[참여형] 연수 참가 관련 : [[수강생의요구]]정리</p>
 <ul>
@@ -17,7 +20,7 @@
             <li><a href="https://zipnumsa.github.io/disqus.html">파일 첨부 포함된 페이지 가서 보기</a></li>
 </ul>
 
-<p>[참여중] 망한 수업 사례 공유 <img src="https://github.com/zipnumsa/zipnumsa.github.io/blob/master/img/icon_new.gif?raw=true" height="15px"></p>
+<p>[참여중] 망한 수업 사례 공유 </p>
 <ul>
             <li>[[망한 수업]] 보러 가기</li>
 </ul>
